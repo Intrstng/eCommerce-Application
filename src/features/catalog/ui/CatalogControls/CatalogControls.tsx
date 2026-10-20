@@ -73,18 +73,18 @@ export const CatalogControls: FC<CatalogControlsProps> = ({
                             }}
                         />
                     </Box>
-                    <Box className={S.searchContainer}>
-                        <input
-                            type="text"
-                            placeholder="Search..."
-                            value={searchParameters.get('search') ?? ''}
-                            onChange={event => {
-                                updateParameterCB('search', event.target.value);
-                            }}
-                            className={S.searchInputField}
-                        />
-                        <img src={searchSvg} alt={'Search'} className={S.searchIcon} />
-                    </Box>
+                    {/*<Box className={S.searchContainer}>*/}
+                    {/*    <input*/}
+                    {/*        type="text"*/}
+                    {/*        placeholder="Search..."*/}
+                    {/*        value={searchParameters.get('search') ?? ''}*/}
+                    {/*        onChange={event => {*/}
+                    {/*            updateParameterCB('search', event.target.value);*/}
+                    {/*        }}*/}
+                    {/*        className={S.searchInputField}*/}
+                    {/*    />*/}
+                    {/*    <img src={searchSvg} alt={'Search'} className={S.searchIcon} />*/}
+                    {/*</Box>*/}
                 </Box>
                 <button onClick={handleClearFiltersCB} className={S.clearButton} disabled={!hasActiveFilters}>
                     Clear
