@@ -70,14 +70,23 @@ export function setProductDataFromProjectionResponse(data: ProductProjectionPage
 
     return data.results.map(product => {
         const masterVariant = product.masterVariant;
+        // const description = {
+        //     ru: product.description?.ru ?? 'No description available',
+        //     en: product.description?.en ?? 'No description available',
+        // };
+        //
+        // const name = {
+        //     ru: product.name.ru || 'Unnamed product',
+        //     en: product.name.en || 'Unnamed product',
+        // };
         const description = {
-            ru: product.description?.ru ?? 'No description available',
-            en: product.description?.en ?? 'No description available',
+            ru: product.description?.['de-DE'] ?? 'No description available',
+            en: product.description?.['en-US'] ?? 'No description available',
         };
 
         const name = {
-            ru: product.name.ru || 'Unnamed product',
-            en: product.name.en || 'Unnamed product',
+            ru: product.name['de-DE'] ?? 'Unnamed product',
+            en: product.name['en-US'] ?? 'Unnamed product',
         };
 
         const prices =

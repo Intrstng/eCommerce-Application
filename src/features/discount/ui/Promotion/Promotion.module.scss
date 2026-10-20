@@ -37,7 +37,7 @@
         display: flex;
         flex-direction: column;
         gap: 24px;
-        width: 250px;
+        width: 275px;
     }
 
     .row1 {
@@ -276,6 +276,12 @@
     .card,
     .card1 {
         height: 194px;
+    }
+
+    .card {
+        .content {
+            width: 250px;
+        }
     }
 
     .card1 {
