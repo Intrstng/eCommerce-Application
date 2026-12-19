@@ -3,7 +3,6 @@ import { useState } from 'react';
 import Box from '@mui/material/Box';
 import { CatalogFilterSelect } from '../CatalogFilterSelect/CatalogFilterSelect';
 import { useSearchParams } from 'react-router-dom';
-import searchSvg from '../../../../assets/icons/search.svg';
 import S from './CatalogControls.module.scss';
 import icons from '../../../../assets/icons/icons';
 import { Pagination } from '../../../../common/components/Pagination/Pagination';
